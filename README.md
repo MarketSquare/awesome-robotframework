@@ -316,6 +316,7 @@ The Robot Framework Foundation is a non-profit organization that supports the de
 - [AssertionEngine](https://github.com/MarketSquare/AssertionEngine) - Generic assertions for use inside libraries.
 - [Mock](https://github.com/olesz/robotframework-mock) - Library for mocking keywords in unit tests.
 - [RobotLibrary](https://github.com/datakurre/robotframework-robotlibrary) - Keywords for testing Robot Framework tasks.
+- [robotframework-clang](https://github.com/maxrossello/robotframework-clang) - Library designed to execute and unit test C++ code interactively using Clang-REPL.
 
 
 ### Visual Testing
